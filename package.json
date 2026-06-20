@@ -1,0 +1,7 @@
+{
+  "name": "mannat-haveli",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx -y http-server . -p 8085 -c-1 --cors"
+  }
+}
